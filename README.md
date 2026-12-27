@@ -22,7 +22,6 @@ decoding and vehicle specifications. No API key. No signup.
 ## Run locally (Windows / Git Bash)
 
     py -3 -m venv .venv
-    source .venv/Scripts/activate
     pip install -r scripts/requirements.txt
     python scripts/build_dictionary.py
     python scripts/verify_endpoints.py
