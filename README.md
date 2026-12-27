@@ -7,8 +7,8 @@ decoding and vehicle specifications. No API key. No signup.
 **Guide:** https://5neha.github.io/vpic-api-guide/
 **Upstream audited:** vPIC 4.10 (code change 2026-10-17), verified 2026-12-18.
 
-[![Deploy](https://github.com/<your-username>/vpic-api-docs/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/<your-username>/vpic-api-docs/actions/workflows/pages.yml)
-[![Verify](https://github.com/<your-username>/vpic-api-docs/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/<your-username>/vpic-api-docs/actions/workflows/verify.yml)
+[![Deploy](https://github.com/5neha/vpic-api-docs/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/5neha/vpic-api-docs/actions/workflows/pages.yml)
+[![Verify](https://github.com/5neha/vpic-api-docs/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/5neha/vpic-api-docs/actions/workflows/verify.yml)
 
 ## What this adds to the official one-pager
 
