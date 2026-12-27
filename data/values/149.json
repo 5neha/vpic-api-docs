@@ -1,0 +1,42 @@
+{
+  "Count": 7,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:149",
+  "Results": [
+    {
+      "ElementName": "Bus Type",
+      "Id": 1,
+      "Name": "Commuter Coach"
+    },
+    {
+      "ElementName": "Bus Type",
+      "Id": 2,
+      "Name": "Double Deck Coach"
+    },
+    {
+      "ElementName": "Bus Type",
+      "Id": 3,
+      "Name": "Tourist Coach"
+    },
+    {
+      "ElementName": "Bus Type",
+      "Id": 4,
+      "Name": "Urban Bus"
+    },
+    {
+      "ElementName": "Bus Type",
+      "Id": 5,
+      "Name": "Transit Bus"
+    },
+    {
+      "ElementName": "Bus Type",
+      "Id": 6,
+      "Name": "Entertainer Coach"
+    },
+    {
+      "ElementName": "Bus Type",
+      "Id": 7,
+      "Name": "Motorhome"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:103",
+  "Results": [
+    {
+      "ElementName": "Lane Keeping Assistance (LKA)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Lane Keeping Assistance (LKA)",
+      "Id": 4,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Lane Keeping Assistance (LKA)",
+      "Id": 5,
+      "Name": "Optional"
+    }
+  ]
+}

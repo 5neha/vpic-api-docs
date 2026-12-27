@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:194",
+  "Results": [
+    {
+      "ElementName": "Lane Centering Assistance",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Lane Centering Assistance",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Lane Centering Assistance",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

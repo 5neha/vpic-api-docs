@@ -1,0 +1,182 @@
+{
+  "Count": 35,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:10",
+  "Results": [
+    {
+      "ElementName": "Destination Market",
+      "Id": 1,
+      "Name": "49 States (Except California)"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 2,
+      "Name": "50 States"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 3,
+      "Name": "California"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 4,
+      "Name": "Canada"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 5,
+      "Name": "Europe"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 6,
+      "Name": "Worldwide"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 7,
+      "Name": "Japan"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 8,
+      "Name": "Gulf States"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 9,
+      "Name": "South Korea"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 10,
+      "Name": "Non-U.S., Non-Canada"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 11,
+      "Name": "Mexico"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 12,
+      "Name": "Non-U.S., Canada, or Mexico"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 13,
+      "Name": "Other Export Market (BUX) "
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 14,
+      "Name": "U.S., Canada"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 15,
+      "Name": "U.S., Canada, Other Export Market (BUX)"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 16,
+      "Name": "U.S., Canada, Mexico, Other Export Market (BUX)"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 17,
+      "Name": "U.S."
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 18,
+      "Name": "U.S., Canada, Mexico"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 19,
+      "Name": "U.S., Mexico"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 20,
+      "Name": "U.S., Other Export Market (BUX)"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 21,
+      "Name": "U.S., Mexico, Other Export Market (BUX)"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 22,
+      "Name": "Hawaii"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 23,
+      "Name": "Alaska"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 24,
+      "Name": "Continental US (excluding Hawaii and Alaska)"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 25,
+      "Name": "Australia"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 26,
+      "Name": "England"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 27,
+      "Name": "Brazil"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 28,
+      "Name": "Canada, Mexico, Other Export Market (BUX)"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 29,
+      "Name": "United Kingdom (UK)"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 30,
+      "Name": "Holland"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 31,
+      "Name": "Canada and Other Export Market (BUX) "
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 32,
+      "Name": "Rest of the World (ROW)"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 33,
+      "Name": "Arabian Countries"
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 34,
+      "Name": "Mexico and Other Export Market (BUX) "
+    },
+    {
+      "ElementName": "Destination Market",
+      "Id": 35,
+      "Name": "U.S., Puerto Rico, Canada"
+    }
+  ]
+}

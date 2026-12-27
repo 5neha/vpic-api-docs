@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:202",
+  "Results": [
+    {
+      "ElementName": "Combined Braking System (CBS)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Combined Braking System (CBS)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Combined Braking System (CBS)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

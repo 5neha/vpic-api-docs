@@ -1,0 +1,52 @@
+{
+  "Count": 9,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:116",
+  "Results": [
+    {
+      "ElementName": "Trailer Type Connection",
+      "Id": 1,
+      "Name": "Ball Type Pull"
+    },
+    {
+      "ElementName": "Trailer Type Connection",
+      "Id": 2,
+      "Name": "Pintle Hitch/Hook"
+    },
+    {
+      "ElementName": "Trailer Type Connection",
+      "Id": 3,
+      "Name": "Gooseneck"
+    },
+    {
+      "ElementName": "Trailer Type Connection",
+      "Id": 4,
+      "Name": "Straight Semi/Semi Trailer"
+    },
+    {
+      "ElementName": "Trailer Type Connection",
+      "Id": 5,
+      "Name": "Fifth Wheel"
+    },
+    {
+      "ElementName": "Trailer Type Connection",
+      "Id": 6,
+      "Name": "Kingpin"
+    },
+    {
+      "ElementName": "Trailer Type Connection",
+      "Id": 14,
+      "Name": "Bumper Pull"
+    },
+    {
+      "ElementName": "Trailer Type Connection",
+      "Id": 30,
+      "Name": "Other"
+    },
+    {
+      "ElementName": "Trailer Type Connection",
+      "Id": 31,
+      "Name": "Ball Hitch"
+    }
+  ]
+}

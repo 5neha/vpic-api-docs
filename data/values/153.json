@@ -1,0 +1,27 @@
+{
+  "Count": 4,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:153",
+  "Results": [
+    {
+      "ElementName": "Motorcycle Chassis Type",
+      "Id": 1,
+      "Name": "Trike"
+    },
+    {
+      "ElementName": "Motorcycle Chassis Type",
+      "Id": 2,
+      "Name": "Three-Wheeler - Other"
+    },
+    {
+      "ElementName": "Motorcycle Chassis Type",
+      "Id": 3,
+      "Name": "Autocycle (Open or Closed)"
+    },
+    {
+      "ElementName": "Motorcycle Chassis Type",
+      "Id": 4,
+      "Name": "Reverse Trike"
+    }
+  ]
+}

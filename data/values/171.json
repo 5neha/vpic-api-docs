@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:171",
+  "Results": [
+    {
+      "ElementName": "Pedestrian Automatic Emergency Braking (PAEB)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Pedestrian Automatic Emergency Braking (PAEB)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Pedestrian Automatic Emergency Braking (PAEB)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

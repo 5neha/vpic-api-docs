@@ -1,0 +1,27 @@
+{
+  "Count": 4,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:148",
+  "Results": [
+    {
+      "ElementName": "Bus Floor Configuration Type",
+      "Id": 1,
+      "Name": "Normal"
+    },
+    {
+      "ElementName": "Bus Floor Configuration Type",
+      "Id": 2,
+      "Name": "Lift/Raised"
+    },
+    {
+      "ElementName": "Bus Floor Configuration Type",
+      "Id": 3,
+      "Name": "Sleeper Coach"
+    },
+    {
+      "ElementName": "Bus Floor Configuration Type",
+      "Id": 4,
+      "Name": "Low Floor"
+    }
+  ]
+}

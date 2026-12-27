@@ -1,0 +1,32 @@
+{
+  "Count": 5,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:145",
+  "Results": [
+    {
+      "ElementName": "Axle Configuration",
+      "Id": 1,
+      "Name": "SBA - Set-Back Axle"
+    },
+    {
+      "ElementName": "Axle Configuration",
+      "Id": 2,
+      "Name": "SFA - Set-Forward Axle"
+    },
+    {
+      "ElementName": "Axle Configuration",
+      "Id": 3,
+      "Name": "Tandem"
+    },
+    {
+      "ElementName": "Axle Configuration",
+      "Id": 4,
+      "Name": "Independent Axle"
+    },
+    {
+      "ElementName": "Axle Configuration",
+      "Id": 5,
+      "Name": "Single"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:179",
+  "Results": [
+    {
+      "ElementName": "Semiautomatic Headlamp Beam Switching",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Semiautomatic Headlamp Beam Switching",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Semiautomatic Headlamp Beam Switching",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

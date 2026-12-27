@@ -1,0 +1,17 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:65",
+  "Results": [
+    {
+      "ElementName": "Front Air Bag Locations",
+      "Id": 1,
+      "Name": "Driver Seat Only"
+    },
+    {
+      "ElementName": "Front Air Bag Locations",
+      "Id": 3,
+      "Name": "1st Row (Driver and Passenger)"
+    }
+  ]
+}

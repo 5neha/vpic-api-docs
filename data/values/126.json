@@ -1,0 +1,37 @@
+{
+  "Count": 6,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:126",
+  "Results": [
+    {
+      "ElementName": "Electrification Level",
+      "Id": 1,
+      "Name": "Mild HEV (Hybrid Electric Vehicle)"
+    },
+    {
+      "ElementName": "Electrification Level",
+      "Id": 2,
+      "Name": "Strong HEV (Hybrid Electric Vehicle)"
+    },
+    {
+      "ElementName": "Electrification Level",
+      "Id": 3,
+      "Name": "PHEV (Plug-in Hybrid Electric Vehicle)"
+    },
+    {
+      "ElementName": "Electrification Level",
+      "Id": 4,
+      "Name": "BEV (Battery Electric Vehicle)"
+    },
+    {
+      "ElementName": "Electrification Level",
+      "Id": 5,
+      "Name": "FCEV (Fuel Cell Electric Vehicle)"
+    },
+    {
+      "ElementName": "Electrification Level",
+      "Id": 9,
+      "Name": "HEV (Hybrid Electric Vehicle) - Level Unknown"
+    }
+  ]
+}

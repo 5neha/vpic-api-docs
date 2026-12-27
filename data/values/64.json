@@ -1,0 +1,32 @@
+{
+  "Count": 5,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:64",
+  "Results": [
+    {
+      "ElementName": "Engine Configuration",
+      "Id": 1,
+      "Name": "In-Line"
+    },
+    {
+      "ElementName": "Engine Configuration",
+      "Id": 2,
+      "Name": "V-Shaped"
+    },
+    {
+      "ElementName": "Engine Configuration",
+      "Id": 3,
+      "Name": "Rotary"
+    },
+    {
+      "ElementName": "Engine Configuration",
+      "Id": 4,
+      "Name": "W Shaped"
+    },
+    {
+      "ElementName": "Engine Configuration",
+      "Id": 5,
+      "Name": "Horizontally Opposed (boxer)"
+    }
+  ]
+}

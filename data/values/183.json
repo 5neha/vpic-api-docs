@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:183",
+  "Results": [
+    {
+      "ElementName": "Rear Cross Traffic Alert",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Rear Cross Traffic Alert",
+      "Id": 2,
+      "Name": "Optional"
+    },
+    {
+      "ElementName": "Rear Cross Traffic Alert",
+      "Id": 3,
+      "Name": "Not Available"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:100",
+  "Results": [
+    {
+      "ElementName": "Traction Control",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Traction Control",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Traction Control",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

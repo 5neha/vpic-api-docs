@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:173",
+  "Results": [
+    {
+      "ElementName": "Automatic Pedestrian Alerting Sound (for Hybrid and EV only)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Automatic Pedestrian Alerting Sound (for Hybrid and EV only)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Automatic Pedestrian Alerting Sound (for Hybrid and EV only)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

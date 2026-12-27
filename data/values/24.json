@@ -1,0 +1,77 @@
+{
+  "Count": 14,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:24",
+  "Results": [
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 1,
+      "Name": "Diesel"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 2,
+      "Name": "Electric"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 4,
+      "Name": "Gasoline"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 6,
+      "Name": "Compressed Natural Gas (CNG)"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 7,
+      "Name": "Liquefied Natural Gas (LNG)"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 8,
+      "Name": "Compressed Hydrogen/Hydrogen"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 9,
+      "Name": "Liquefied Petroleum Gas (propane or LPG)"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 10,
+      "Name": "Ethanol (E85)"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 11,
+      "Name": "Neat Ethanol (E100)"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 13,
+      "Name": "Methanol (M85)"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 14,
+      "Name": "Neat Methanol (M100)"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 15,
+      "Name": "Flexible Fuel Vehicle (FFV)"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 17,
+      "Name": "Natural Gas"
+    },
+    {
+      "ElementName": "Fuel Type - Primary",
+      "Id": 18,
+      "Name": "Fuel Cell"
+    }
+  ]
+}

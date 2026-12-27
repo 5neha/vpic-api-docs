@@ -1,0 +1,316 @@
+{
+  "generated_utc": "2026-12-27T17:50:18+00:00",
+  "endpoint": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeId/474?format=json",
+  "methodology": "Single pass. Stages 1,2,4,8,12 req/s, 10 requests each, 20 s cooldown between stages. Stops at first 403/429/503 or transport error. Hard ceiling 12 req/s. Observed, not contractual.",
+  "total_requests": 50,
+  "max_clean_rps": 12,
+  "first_blocked_rps": null,
+  "stopped_reason": "completed all stages",
+  "stages": [
+    {
+      "rps": 1,
+      "requests": 10,
+      "clean": true,
+      "status_counts": {
+        "200": 10
+      },
+      "median_ms": 308,
+      "detail": [
+        {
+          "i": 0,
+          "http": 200,
+          "ms": 591
+        },
+        {
+          "i": 1,
+          "http": 200,
+          "ms": 316
+        },
+        {
+          "i": 2,
+          "http": 200,
+          "ms": 305
+        },
+        {
+          "i": 3,
+          "http": 200,
+          "ms": 303
+        },
+        {
+          "i": 4,
+          "http": 200,
+          "ms": 308
+        },
+        {
+          "i": 5,
+          "http": 200,
+          "ms": 300
+        },
+        {
+          "i": 6,
+          "http": 200,
+          "ms": 297
+        },
+        {
+          "i": 7,
+          "http": 200,
+          "ms": 307
+        },
+        {
+          "i": 8,
+          "http": 200,
+          "ms": 311
+        },
+        {
+          "i": 9,
+          "http": 200,
+          "ms": 310
+        }
+      ]
+    },
+    {
+      "rps": 2,
+      "requests": 10,
+      "clean": true,
+      "status_counts": {
+        "200": 10
+      },
+      "median_ms": 374,
+      "detail": [
+        {
+          "i": 0,
+          "http": 200,
+          "ms": 431
+        },
+        {
+          "i": 1,
+          "http": 200,
+          "ms": 305
+        },
+        {
+          "i": 2,
+          "http": 200,
+          "ms": 373
+        },
+        {
+          "i": 3,
+          "http": 200,
+          "ms": 374
+        },
+        {
+          "i": 4,
+          "http": 200,
+          "ms": 333
+        },
+        {
+          "i": 5,
+          "http": 200,
+          "ms": 303
+        },
+        {
+          "i": 6,
+          "http": 200,
+          "ms": 382
+        },
+        {
+          "i": 7,
+          "http": 200,
+          "ms": 558
+        },
+        {
+          "i": 8,
+          "http": 200,
+          "ms": 418
+        },
+        {
+          "i": 9,
+          "http": 200,
+          "ms": 304
+        }
+      ]
+    },
+    {
+      "rps": 4,
+      "requests": 10,
+      "clean": true,
+      "status_counts": {
+        "200": 10
+      },
+      "median_ms": 307,
+      "detail": [
+        {
+          "i": 0,
+          "http": 200,
+          "ms": 309
+        },
+        {
+          "i": 1,
+          "http": 200,
+          "ms": 305
+        },
+        {
+          "i": 2,
+          "http": 200,
+          "ms": 295
+        },
+        {
+          "i": 3,
+          "http": 200,
+          "ms": 304
+        },
+        {
+          "i": 4,
+          "http": 200,
+          "ms": 308
+        },
+        {
+          "i": 5,
+          "http": 200,
+          "ms": 307
+        },
+        {
+          "i": 6,
+          "http": 200,
+          "ms": 304
+        },
+        {
+          "i": 7,
+          "http": 200,
+          "ms": 322
+        },
+        {
+          "i": 8,
+          "http": 200,
+          "ms": 312
+        },
+        {
+          "i": 9,
+          "http": 200,
+          "ms": 303
+        }
+      ]
+    },
+    {
+      "rps": 8,
+      "requests": 10,
+      "clean": true,
+      "status_counts": {
+        "200": 10
+      },
+      "median_ms": 320,
+      "detail": [
+        {
+          "i": 0,
+          "http": 200,
+          "ms": 313
+        },
+        {
+          "i": 1,
+          "http": 200,
+          "ms": 354
+        },
+        {
+          "i": 2,
+          "http": 200,
+          "ms": 313
+        },
+        {
+          "i": 3,
+          "http": 200,
+          "ms": 320
+        },
+        {
+          "i": 4,
+          "http": 200,
+          "ms": 301
+        },
+        {
+          "i": 5,
+          "http": 200,
+          "ms": 332
+        },
+        {
+          "i": 6,
+          "http": 200,
+          "ms": 343
+        },
+        {
+          "i": 7,
+          "http": 200,
+          "ms": 299
+        },
+        {
+          "i": 8,
+          "http": 200,
+          "ms": 359
+        },
+        {
+          "i": 9,
+          "http": 200,
+          "ms": 301
+        }
+      ]
+    },
+    {
+      "rps": 12,
+      "requests": 10,
+      "clean": true,
+      "status_counts": {
+        "200": 10
+      },
+      "median_ms": 320,
+      "detail": [
+        {
+          "i": 0,
+          "http": 200,
+          "ms": 320
+        },
+        {
+          "i": 1,
+          "http": 200,
+          "ms": 313
+        },
+        {
+          "i": 2,
+          "http": 200,
+          "ms": 298
+        },
+        {
+          "i": 3,
+          "http": 200,
+          "ms": 326
+        },
+        {
+          "i": 4,
+          "http": 200,
+          "ms": 318
+        },
+        {
+          "i": 5,
+          "http": 200,
+          "ms": 304
+        },
+        {
+          "i": 6,
+          "http": 200,
+          "ms": 304
+        },
+        {
+          "i": 7,
+          "http": 200,
+          "ms": 332
+        },
+        {
+          "i": 8,
+          "http": 200,
+          "ms": 354
+        },
+        {
+          "i": 9,
+          "http": 200,
+          "ms": 366
+        }
+      ]
+    }
+  ]
+}

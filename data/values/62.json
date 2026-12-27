@@ -1,0 +1,27 @@
+{
+  "Count": 4,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:62",
+  "Results": [
+    {
+      "ElementName": "Valve Train Design",
+      "Id": 1,
+      "Name": "Camless Valve Actuation (CVA)"
+    },
+    {
+      "ElementName": "Valve Train Design",
+      "Id": 2,
+      "Name": "Dual Overhead Cam (DOHC)"
+    },
+    {
+      "ElementName": "Valve Train Design",
+      "Id": 3,
+      "Name": "Overhead Valve (OHV)"
+    },
+    {
+      "ElementName": "Valve Train Design",
+      "Id": 4,
+      "Name": "Single Overhead Cam (SOHC)"
+    }
+  ]
+}

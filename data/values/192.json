@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:192",
+  "Results": [
+    {
+      "ElementName": "Rear Automatic Emergency Braking",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Rear Automatic Emergency Braking",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Rear Automatic Emergency Braking",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

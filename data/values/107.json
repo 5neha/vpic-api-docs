@@ -1,0 +1,37 @@
+{
+  "Count": 6,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:107",
+  "Results": [
+    {
+      "ElementName": "Side Air Bag Locations",
+      "Id": 1,
+      "Name": "Driver Seat Only"
+    },
+    {
+      "ElementName": "Side Air Bag Locations",
+      "Id": 2,
+      "Name": "Passenger Seat Only"
+    },
+    {
+      "ElementName": "Side Air Bag Locations",
+      "Id": 3,
+      "Name": "1st Row (Driver and Passenger)"
+    },
+    {
+      "ElementName": "Side Air Bag Locations",
+      "Id": 4,
+      "Name": "1st and 2nd Rows"
+    },
+    {
+      "ElementName": "Side Air Bag Locations",
+      "Id": 5,
+      "Name": "1st and 2nd and 3rd Rows"
+    },
+    {
+      "ElementName": "Side Air Bag Locations",
+      "Id": 6,
+      "Name": "All Rows"
+    }
+  ]
+}

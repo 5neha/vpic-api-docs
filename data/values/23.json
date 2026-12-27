@@ -1,0 +1,17 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:23",
+  "Results": [
+    {
+      "ElementName": "Entertainment System",
+      "Id": 1,
+      "Name": "Rear Entertainment System"
+    },
+    {
+      "ElementName": "Entertainment System",
+      "Id": 2,
+      "Name": "CD + Stereo"
+    }
+  ]
+}

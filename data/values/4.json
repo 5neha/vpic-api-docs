@@ -1,0 +1,67 @@
+{
+  "Count": 12,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:4",
+  "Results": [
+    {
+      "ElementName": "Cab Type",
+      "Id": 2,
+      "Name": "Extra/Super/Quad/Double/King/Extended"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 3,
+      "Name": "Regular"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 4,
+      "Name": "Crew/Super Crew/Crew Max"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 5,
+      "Name": "MDHD: Conventional"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 6,
+      "Name": "MDHD: COE (Cab Over Engine)"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 7,
+      "Name": "MDHD: CBE (Cab Behind Engine)"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 8,
+      "Name": "MDHD: CAE (Cab Above Engine)"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 9,
+      "Name": "MDHD: LCF (Low Cab Forward)"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 10,
+      "Name": "MDHD: Tilt"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 11,
+      "Name": "MDHD: Non-Tilt"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 12,
+      "Name": "MDHD: Cab Beside Engine"
+    },
+    {
+      "ElementName": "Cab Type",
+      "Id": 13,
+      "Name": "Mega"
+    }
+  ]
+}

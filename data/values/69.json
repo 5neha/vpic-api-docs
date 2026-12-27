@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:69",
+  "Results": [
+    {
+      "ElementName": "Knee Air Bag Locations",
+      "Id": 1,
+      "Name": "Driver Seat Only"
+    },
+    {
+      "ElementName": "Knee Air Bag Locations",
+      "Id": 2,
+      "Name": "Passenger Seat Only"
+    },
+    {
+      "ElementName": "Knee Air Bag Locations",
+      "Id": 3,
+      "Name": "1st Row (Driver and Passenger)"
+    }
+  ]
+}

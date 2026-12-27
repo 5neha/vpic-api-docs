@@ -1,0 +1,32 @@
+{
+  "Count": 5,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:42",
+  "Results": [
+    {
+      "ElementName": "Brake System Type",
+      "Id": 1,
+      "Name": "Air"
+    },
+    {
+      "ElementName": "Brake System Type",
+      "Id": 2,
+      "Name": "Hydraulic"
+    },
+    {
+      "ElementName": "Brake System Type",
+      "Id": 3,
+      "Name": "Air and Hydraulic"
+    },
+    {
+      "ElementName": "Brake System Type",
+      "Id": 4,
+      "Name": "Electric"
+    },
+    {
+      "ElementName": "Brake System Type",
+      "Id": 5,
+      "Name": "Mechanical"
+    }
+  ]
+}

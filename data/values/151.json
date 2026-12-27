@@ -1,0 +1,112 @@
+{
+  "Count": 21,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:151",
+  "Results": [
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 2,
+      "Name": "Chopper/Chopped"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 3,
+      "Name": "Reverse Trike"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 4,
+      "Name": "Rigid Frame"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 5,
+      "Name": "Sportster"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 6,
+      "Name": "Dresser"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 7,
+      "Name": "Bobber"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 8,
+      "Name": "Roller Kit"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 9,
+      "Name": "Show Bike"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 10,
+      "Name": "Drop Seat"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 11,
+      "Name": "Street/Prostreet"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 12,
+      "Name": "Hot Rod"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 13,
+      "Name": "Bagger"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 14,
+      "Name": "Tour/Touring"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 15,
+      "Name": "Base"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 16,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 17,
+      "Name": "Drag"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 18,
+      "Name": "Cruising"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 19,
+      "Name": "Scooter"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 20,
+      "Name": "Cafe Racer"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 21,
+      "Name": "Side-by-Side Seating"
+    },
+    {
+      "ElementName": "Custom Motorcycle Type",
+      "Id": 22,
+      "Name": "Utility"
+    }
+  ]
+}

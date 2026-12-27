@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:170",
+  "Results": [
+    {
+      "ElementName": "Dynamic Brake Support (DBS)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Dynamic Brake Support (DBS)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Dynamic Brake Support (DBS)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

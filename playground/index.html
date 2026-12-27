@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vPIC Playground — Live VIN Decoder</title>
+<script>(function(){try{var t=localStorage.getItem("vpic-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/theme.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="../index.html">vPIC Playground</a>
+<span class="tag">Standalone live tester</span>
+<button class="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+</header>
+<main class="content wide">
+<h1>Decode a VIN</h1>
+<div class="controls">
+<label>vin<input id="pg-vin" value="1HGCM82633A004352" size="24"></label>
+<label>modelyear<input id="pg-year" value="" size="8" placeholder="optional"></label>
+<label>format
+<select id="pg-format">
+<option value="json">json</option>
+<option value="csv">csv</option>
+<option value="xml">xml</option>
+</select>
+</label>
+<button id="pg-run" type="button">Run Live</button>
+</div>
+<div class="strip" id="pg-strip" aria-live="polite"></div>
+<div class="out" id="pg-out"></div>
+<h2>Quick calls</h2>
+<div class="controls" id="pg-quick"></div>
+<div class="out" id="pg-quick-out"></div>
+<p><a href="../index.html">&larr; Back to the hub</a></p>
+</main>
+<footer class="foot">Community project. Not affiliated with NHTSA.</footer>
+</body>
+</html>

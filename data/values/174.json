@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:174",
+  "Results": [
+    {
+      "ElementName": "Automatic Crash Notification (ACN)/Advanced Automatic Crash Notification (AACN)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Automatic Crash Notification (ACN)/Advanced Automatic Crash Notification (AACN)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Automatic Crash Notification (ACN)/Advanced Automatic Crash Notification (AACN)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

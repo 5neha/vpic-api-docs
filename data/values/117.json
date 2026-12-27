@@ -1,0 +1,152 @@
+{
+  "Count": 29,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:117",
+  "Results": [
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 1,
+      "Name": "Snowmobile Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 2,
+      "Name": "Boat Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 3,
+      "Name": "Car Hauler Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 4,
+      "Name": "Dump Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 5,
+      "Name": "Box or Van Enclosed Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 6,
+      "Name": "Flatbed or Platform Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 10,
+      "Name": "Camping or Travel Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 13,
+      "Name": "Live Animal Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 15,
+      "Name": "Tank Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 16,
+      "Name": "Utility Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 17,
+      "Name": "Landscape Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 19,
+      "Name": "Logging Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 23,
+      "Name": "Equipment Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 43,
+      "Name": "Roll-off Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 45,
+      "Name": "Dolly"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 46,
+      "Name": "Incomplete Trailer Chassis"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 58,
+      "Name": "Auto Transporter"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 82,
+      "Name": "House Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 91,
+      "Name": "Pole Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 101,
+      "Name": "Other Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 109,
+      "Name": "Intermodal Container Chassis or Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 111,
+      "Name": "Specialty Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 136,
+      "Name": "Agricultural Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 154,
+      "Name": "Construction Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 162,
+      "Name": "Concession Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 180,
+      "Name": "Grain, Chip, or Gravel Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 187,
+      "Name": "Mixer Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 188,
+      "Name": "Special Purpose Trailer"
+    },
+    {
+      "ElementName": "Trailer Body Type",
+      "Id": 189,
+      "Name": "Mobile Facility Trailer"
+    }
+  ]
+}

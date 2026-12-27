@@ -1,0 +1,82 @@
+{
+  "Count": 15,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:143",
+  "Results": [
+    {
+      "ElementName": "Error Code",
+      "Id": 0,
+      "Name": "0 - VIN decoded clean. Check Digit (9th position) is correct"
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 1,
+      "Name": "1 - Check Digit (9th position) does not calculate properly"
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 2,
+      "Name": "2 - VIN corrected, error in one position "
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 3,
+      "Name": "3 - VIN corrected, error in one position (assuming Check Digit is correct)"
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 4,
+      "Name": "4 - VIN corrected, error in one position only (indicated by ! in Suggested VIN), multiple matches found"
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 5,
+      "Name": "5 - VIN has errors in few positions"
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 6,
+      "Name": "6 - Incomplete VIN"
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 7,
+      "Name": "7 - Manufacturer is not registered with NHTSA for sale or importation in the U.S. for use on U.S roads; Please contact the manufacturer directly for more information"
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 8,
+      "Name": "8 - No detailed data available currently"
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 9,
+      "Name": "9 - Glider Warning - A \"Glider\" is not a \"motor vehicle\", as defined in 49 U.S.C. 30102(a)(6), and cannot be assigned a VIN that meets 49 CFR Part 565 requirements"
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 10,
+      "Name": "10 - Off-Road Vehicle Warning \u2013 This is not a Vehicle Identification Number (VIN) for a motor vehicle. This indicates that the manufacturer did not certify this product as complying with the Federal Motor Vehicle Safety Standards that are applicable to motor vehicles as defined in 49 U.S.C. 30102. "
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 11,
+      "Name": "11 - Incorrect Model Year - Position 10 does not match valid model year codes (I, O, Q, U, Z, 0). Decoded data may not be accurate."
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 12,
+      "Name": "12 - Model Year Warning - Model Year entered for decoding with VIN does not match the model year based on the 10th position in VIN."
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 14,
+      "Name": "14 - Unable to provide information for some of the characters in the VIN, based on the manufacturer submission."
+    },
+    {
+      "ElementName": "Error Code",
+      "Id": 400,
+      "Name": "400 - Invalid Characters Present"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:135",
+  "Results": [
+    {
+      "ElementName": "Turbo",
+      "Id": 1,
+      "Name": "Yes"
+    },
+    {
+      "ElementName": "Turbo",
+      "Id": 2,
+      "Name": "No"
+    }
+  ]
+}

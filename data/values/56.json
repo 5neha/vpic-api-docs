@@ -1,0 +1,37 @@
+{
+  "Count": 6,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:56",
+  "Results": [
+    {
+      "ElementName": "Seat Cushion Air Bag Locations",
+      "Id": 1,
+      "Name": "Driver Seat Only"
+    },
+    {
+      "ElementName": "Seat Cushion Air Bag Locations",
+      "Id": 2,
+      "Name": "Passenger Seat Only"
+    },
+    {
+      "ElementName": "Seat Cushion Air Bag Locations",
+      "Id": 3,
+      "Name": "1st Row (Driver and Passenger)"
+    },
+    {
+      "ElementName": "Seat Cushion Air Bag Locations",
+      "Id": 4,
+      "Name": "1st and 2nd Rows"
+    },
+    {
+      "ElementName": "Seat Cushion Air Bag Locations",
+      "Id": 5,
+      "Name": "1st and 2nd and 3rd Rows"
+    },
+    {
+      "ElementName": "Seat Cushion Air Bag Locations",
+      "Id": 6,
+      "Name": "All Rows"
+    }
+  ]
+}

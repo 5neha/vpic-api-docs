@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:105",
+  "Results": [
+    {
+      "ElementName": "Parking Assist",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Parking Assist",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Parking Assist",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

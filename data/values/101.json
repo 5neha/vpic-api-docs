@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:101",
+  "Results": [
+    {
+      "ElementName": "Forward Collision Warning (FCW)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Forward Collision Warning (FCW)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Forward Collision Warning (FCW)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

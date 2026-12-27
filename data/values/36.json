@@ -1,0 +1,17 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:36",
+  "Results": [
+    {
+      "ElementName": "Steering Location",
+      "Id": 1,
+      "Name": "Left-Hand Drive (LHD)"
+    },
+    {
+      "ElementName": "Steering Location",
+      "Id": 2,
+      "Name": "Right-Hand Drive (RHD)"
+    }
+  ]
+}

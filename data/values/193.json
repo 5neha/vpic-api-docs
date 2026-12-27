@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:193",
+  "Results": [
+    {
+      "ElementName": "Blind Spot Intervention (BSI)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Blind Spot Intervention (BSI)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Blind Spot Intervention (BSI)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:127",
+  "Results": [
+    {
+      "ElementName": "Charger Level",
+      "Id": 1,
+      "Name": "Level 1 AC Charger (typically 16A 120V 1.9kW or 13-16A 240V 3kW) may incorporate standard domestic power cord."
+    },
+    {
+      "ElementName": "Charger Level",
+      "Id": 2,
+      "Name": "Level 2 AC Charger (up to 80A, 208-240V AC, up to 20kW from single- or three-phase AC) cables permanently fixed to charging station."
+    },
+    {
+      "ElementName": "Charger Level",
+      "Id": 3,
+      "Name": "Level 3 DC Charger or fast charger (up to 400A, up to 600V DC, up to 240kW)"
+    }
+  ]
+}

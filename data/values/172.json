@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:172",
+  "Results": [
+    {
+      "ElementName": "Auto-Reverse System for Windows and Sunroofs",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Auto-Reverse System for Windows and Sunroofs",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Auto-Reverse System for Windows and Sunroofs",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

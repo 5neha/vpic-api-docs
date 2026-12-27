@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:79",
+  "Results": [
+    {
+      "ElementName": "Seat Belt Type",
+      "Id": 1,
+      "Name": "Manual"
+    },
+    {
+      "ElementName": "Seat Belt Type",
+      "Id": 2,
+      "Name": "Automatic"
+    },
+    {
+      "ElementName": "Seat Belt Type",
+      "Id": 3,
+      "Name": "Manual and Automatic"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "Count": 4,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:3",
+  "Results": [
+    {
+      "ElementName": "Bed Type",
+      "Id": 1,
+      "Name": "Long"
+    },
+    {
+      "ElementName": "Bed Type",
+      "Id": 2,
+      "Name": "Short"
+    },
+    {
+      "ElementName": "Bed Type",
+      "Id": 3,
+      "Name": "Extended"
+    },
+    {
+      "ElementName": "Bed Type",
+      "Id": 4,
+      "Name": "Standard"
+    }
+  ]
+}

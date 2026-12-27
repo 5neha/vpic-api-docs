@@ -1,0 +1,67 @@
+{
+  "Count": 12,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:37",
+  "Results": [
+    {
+      "ElementName": "Transmission Style",
+      "Id": 2,
+      "Name": "Automatic"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 3,
+      "Name": "Manual/Standard"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 4,
+      "Name": "Electronic Continuously Variable (e-CVT)"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 7,
+      "Name": "Continuously Variable Transmission (CVT)"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 8,
+      "Name": "Automated Manual Transmission (AMT)"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 9,
+      "Name": "Motorcycle - Shaft Drive"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 10,
+      "Name": "Motorcycle - Chain Drive"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 11,
+      "Name": "Motorcycle - Shaft Drive Off-Road"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 12,
+      "Name": "Motorcycle - CVT Belt Drive"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 13,
+      "Name": "Motorcycle - Chain Drive Off-Road"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 14,
+      "Name": "Dual-Clutch Transmission (DCT)"
+    },
+    {
+      "ElementName": "Transmission Style",
+      "Id": 15,
+      "Name": "Direct Drive"
+    }
+  ]
+}

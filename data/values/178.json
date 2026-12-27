@@ -1,0 +1,87 @@
+{
+  "Count": 16,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:178",
+  "Results": [
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 1,
+      "Name": "Halogen"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 2,
+      "Name": "HID"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 3,
+      "Name": "LED"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 4,
+      "Name": "Other"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 5,
+      "Name": "Halogen, HID"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 6,
+      "Name": "Halogen, LED"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 7,
+      "Name": "Halogen, Other"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 8,
+      "Name": "HID, LED"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 9,
+      "Name": "HID, Other"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 10,
+      "Name": "LED, Other"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 11,
+      "Name": "Halogen, HID, LED"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 12,
+      "Name": "Halogen, HID, Other"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 13,
+      "Name": "Halogen, LED, Other"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 14,
+      "Name": "HID, LED, Other"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 15,
+      "Name": "Halogen, HID, LED, Other"
+    },
+    {
+      "ElementName": "Headlamp Light Source",
+      "Id": 16,
+      "Name": "Laser"
+    }
+  ]
+}

@@ -1,0 +1,1002 @@
+{
+  "Count": 199,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:75",
+  "Results": [
+    {
+      "ElementName": "Plant Country",
+      "Id": 1,
+      "Name": "CANADA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 2,
+      "Name": "GERMANY"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 3,
+      "Name": "JAPAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 4,
+      "Name": "TAIWAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 5,
+      "Name": "UNITED KINGDOM (UK)"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 6,
+      "Name": "UNITED STATES (USA)"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 7,
+      "Name": "AUSTRIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 8,
+      "Name": "CHINA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 9,
+      "Name": "ITALY"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 10,
+      "Name": "SOUTH AFRICA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 11,
+      "Name": "FRANCE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 12,
+      "Name": "MEXICO"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 13,
+      "Name": "TURKEY"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 14,
+      "Name": "AUSTRALIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 15,
+      "Name": "SOUTH KOREA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 16,
+      "Name": "VENEZUELA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 17,
+      "Name": "ARGENTINA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 18,
+      "Name": "BRAZIL"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 19,
+      "Name": "EGYPT"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 21,
+      "Name": "ISRAEL"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 22,
+      "Name": "BELGIUM"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 23,
+      "Name": "SWEDEN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 24,
+      "Name": "SERBIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 25,
+      "Name": "FINLAND"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 26,
+      "Name": "SPAIN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 27,
+      "Name": "SLOVENIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 28,
+      "Name": "ENGLAND"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 29,
+      "Name": "NORTH KOREA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 30,
+      "Name": "THAILAND"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 31,
+      "Name": "NETHERLANDS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 32,
+      "Name": "HUNGARY"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 33,
+      "Name": "SLOVAKIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 34,
+      "Name": "COLOMBIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 35,
+      "Name": "NORTH MACEDONIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 36,
+      "Name": "INDIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 37,
+      "Name": "RUSSIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 38,
+      "Name": "VIETNAM"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 39,
+      "Name": "POLAND"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 40,
+      "Name": "PERU"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 41,
+      "Name": "PORTUGAL"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 42,
+      "Name": "INDONESIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 43,
+      "Name": "MALAYSIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 44,
+      "Name": "ROMANIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 45,
+      "Name": "PUERTO RICO"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 46,
+      "Name": "SINGAPORE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 47,
+      "Name": "NORWAY"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 48,
+      "Name": "CZECH REPUBLIC"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 49,
+      "Name": "COSTA RICA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 50,
+      "Name": "SWITZERLAND"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 51,
+      "Name": "URUGUAY"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 52,
+      "Name": "LAOS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 53,
+      "Name": "MYANMAR (BURMA)"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 54,
+      "Name": "DENMARK"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 55,
+      "Name": "ESTONIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 56,
+      "Name": "NEW ZEALAND"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 57,
+      "Name": "HONG KONG"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 58,
+      "Name": "MOROCCO"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 59,
+      "Name": "AFGHANISTAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 60,
+      "Name": "ALBANIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 61,
+      "Name": "ALGERIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 62,
+      "Name": "ANDORRA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 63,
+      "Name": "ANTIGUA AND  BARBUDA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 64,
+      "Name": "ARMENIA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 65,
+      "Name": "AZERBAIJAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 66,
+      "Name": "BAHAMAS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 67,
+      "Name": "BAHRAIN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 68,
+      "Name": "BANGLADESH"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 69,
+      "Name": "BARBADOS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 70,
+      "Name": "BELARUS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 71,
+      "Name": "BELIZE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 72,
+      "Name": "BENIN "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 73,
+      "Name": "BHUTAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 74,
+      "Name": "BOLIVIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 75,
+      "Name": "BOSNIA AND HERZEGOVINA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 76,
+      "Name": "BOTSWANA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 77,
+      "Name": "BRUNEI "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 78,
+      "Name": "BULGARIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 79,
+      "Name": "BURKINA FASO "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 81,
+      "Name": "BURUNDI "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 82,
+      "Name": "CABO VERDE "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 83,
+      "Name": "CAMBODIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 84,
+      "Name": "CAMEROON"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 85,
+      "Name": "CENTRAL  AFRICAN REPUBLIC "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 86,
+      "Name": "CHAD"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 87,
+      "Name": "CHILE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 88,
+      "Name": "CONGO (BRAZZAVILLE)"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 89,
+      "Name": "CONGO (KINSHASA)"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 90,
+      "Name": "C\u00d4TE D'IVOIRE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 91,
+      "Name": "CROATIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 92,
+      "Name": "CUBA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 93,
+      "Name": "CYPRUS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 94,
+      "Name": "DJIBOUTI"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 95,
+      "Name": "DOMINICA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 96,
+      "Name": "DOMINICAN REPUBLIC"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 97,
+      "Name": "ECUADOR"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 98,
+      "Name": "EL SALVADOR"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 99,
+      "Name": "EQUATORIAL GUINEA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 100,
+      "Name": "ERITREA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 101,
+      "Name": "ETHIOPIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 102,
+      "Name": "FIJI "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 103,
+      "Name": "GABON "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 104,
+      "Name": "GAMBIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 105,
+      "Name": "GEORGIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 106,
+      "Name": "GHANA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 107,
+      "Name": "GREECE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 108,
+      "Name": "GRENADA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 109,
+      "Name": "GUATEMALA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 110,
+      "Name": "GUINEA-BISSAU"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 111,
+      "Name": "GUYANA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 112,
+      "Name": "HAITI"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 113,
+      "Name": "VATICAN CITY (HOLY SEE)"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 114,
+      "Name": "HONDURAS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 115,
+      "Name": "ICELAND"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 116,
+      "Name": "IRAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 117,
+      "Name": "IRAQ"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 118,
+      "Name": "IRELAND"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 119,
+      "Name": "JAMAICA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 120,
+      "Name": "JORDAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 121,
+      "Name": "KAZAKHSTAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 122,
+      "Name": "KENYA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 123,
+      "Name": "KIRIBATI "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 124,
+      "Name": "KOSOVO"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 125,
+      "Name": "KUWAIT "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 126,
+      "Name": "KYRGYZSTAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 128,
+      "Name": "LATVIA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 129,
+      "Name": "LEBANON"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 130,
+      "Name": "LESOTHO"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 131,
+      "Name": "LIBERIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 132,
+      "Name": "LIBYA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 133,
+      "Name": "LIECHTENSTEIN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 134,
+      "Name": "LITHUANIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 135,
+      "Name": "LUXEMBOURG"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 137,
+      "Name": "MADAGASCAR"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 138,
+      "Name": "MALAWI"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 139,
+      "Name": "MALDIVES"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 140,
+      "Name": "MALI"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 141,
+      "Name": "MALTA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 142,
+      "Name": "MARSHALL ISLANDS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 143,
+      "Name": "MAURITANIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 144,
+      "Name": "MAURITIUS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 145,
+      "Name": "FEDERATED STATES OF MICRONESIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 146,
+      "Name": "MOLDOVA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 147,
+      "Name": "MONACO"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 148,
+      "Name": "MONGOLIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 149,
+      "Name": "MONTENEGRO"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 150,
+      "Name": "MOZAMBIQUE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 151,
+      "Name": "NAMIBIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 152,
+      "Name": "NAURU"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 153,
+      "Name": "NEPAL"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 156,
+      "Name": "NICARAGUA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 157,
+      "Name": "NIGER"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 158,
+      "Name": "NIGERIA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 160,
+      "Name": "OMAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 161,
+      "Name": "PAKISTAN "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 162,
+      "Name": "PALAU"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 163,
+      "Name": "PANAMA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 164,
+      "Name": "PAPUA NEW GUINEA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 165,
+      "Name": "PARAGUAY"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 167,
+      "Name": "PHILIPPINES"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 170,
+      "Name": "QATAR  "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 173,
+      "Name": "RWANDA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 174,
+      "Name": "SAINT KITTS AND NEVIS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 175,
+      "Name": "SAINT LUCIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 176,
+      "Name": "SAINT VINCENT AND  THE GRENADINES"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 177,
+      "Name": "SAMOA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 178,
+      "Name": "SAN MARINO"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 180,
+      "Name": "SAO TOME AND PRINCIPE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 181,
+      "Name": "SAUDI ARABIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 182,
+      "Name": "SENEGAL"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 184,
+      "Name": "SEYCHELLES"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 185,
+      "Name": "SIERRA LEONE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 189,
+      "Name": "SOLOMON ISLANDS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 190,
+      "Name": "SOMALIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 192,
+      "Name": "SOUTH SUDAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 194,
+      "Name": "SRI LANKA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 195,
+      "Name": "SUDAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 196,
+      "Name": "SURINAME"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 200,
+      "Name": "SYRIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 201,
+      "Name": "TAJIKISTAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 202,
+      "Name": "TANZANIA "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 204,
+      "Name": "TIMOR-LESTE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 205,
+      "Name": "TOGO"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 206,
+      "Name": "TRINIDAD AND TOBAGO"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 207,
+      "Name": "TUNISIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 209,
+      "Name": "TURKMENISTAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 210,
+      "Name": "TUVALU "
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 211,
+      "Name": "UGANDA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 212,
+      "Name": "UKRAINE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 213,
+      "Name": "UNITED ARAB EMIRATES"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 216,
+      "Name": "UZBEKISTAN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 217,
+      "Name": "VANUATU"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 220,
+      "Name": "YEMEN"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 221,
+      "Name": "ZAMBIA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 222,
+      "Name": "ZIMBABWE"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 223,
+      "Name": "COMOROS"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 224,
+      "Name": "ANGOLA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 225,
+      "Name": "ESWATINI"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 226,
+      "Name": "TONGA"
+    },
+    {
+      "ElementName": "Plant Country",
+      "Id": 227,
+      "Name": "PALESTINE"
+    }
+  ]
+}

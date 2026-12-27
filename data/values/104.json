@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:104",
+  "Results": [
+    {
+      "ElementName": "Backup Camera",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Backup Camera",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Backup Camera",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

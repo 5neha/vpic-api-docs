@@ -1,0 +1,17 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:78",
+  "Results": [
+    {
+      "ElementName": "Pretensioner",
+      "Id": 1,
+      "Name": "Yes"
+    },
+    {
+      "ElementName": "Pretensioner",
+      "Id": 2,
+      "Name": "No"
+    }
+  ]
+}

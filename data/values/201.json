@@ -1,0 +1,37 @@
+{
+  "Count": 6,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:201",
+  "Results": [
+    {
+      "ElementName": "Fuel-Tank Material",
+      "Id": 1,
+      "Name": "Steel"
+    },
+    {
+      "ElementName": "Fuel-Tank Material",
+      "Id": 2,
+      "Name": "Aluminum alloy"
+    },
+    {
+      "ElementName": "Fuel-Tank Material",
+      "Id": 3,
+      "Name": "Fiberglass composite"
+    },
+    {
+      "ElementName": "Fuel-Tank Material",
+      "Id": 4,
+      "Name": "Other composite"
+    },
+    {
+      "ElementName": "Fuel-Tank Material",
+      "Id": 5,
+      "Name": "Injection-molded plastic"
+    },
+    {
+      "ElementName": "Fuel-Tank Material",
+      "Id": 6,
+      "Name": "Injection-molded plastic covered by metal"
+    }
+  ]
+}

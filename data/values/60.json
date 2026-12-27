@@ -1,0 +1,37 @@
+{
+  "Count": 6,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:60",
+  "Results": [
+    {
+      "ElementName": "Wheelbase Type",
+      "Id": 1,
+      "Name": "Long"
+    },
+    {
+      "ElementName": "Wheelbase Type",
+      "Id": 2,
+      "Name": "Short"
+    },
+    {
+      "ElementName": "Wheelbase Type",
+      "Id": 3,
+      "Name": "Super Long"
+    },
+    {
+      "ElementName": "Wheelbase Type",
+      "Id": 4,
+      "Name": "Extra Long"
+    },
+    {
+      "ElementName": "Wheelbase Type",
+      "Id": 5,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Wheelbase Type",
+      "Id": 6,
+      "Name": "Medium"
+    }
+  ]
+}

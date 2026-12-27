@@ -1,0 +1,27 @@
+{
+  "Count": 4,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:200",
+  "Results": [
+    {
+      "ElementName": "Fuel-Tank Type",
+      "Id": 1,
+      "Name": "Saddle"
+    },
+    {
+      "ElementName": "Fuel-Tank Type",
+      "Id": 2,
+      "Name": "Under seat"
+    },
+    {
+      "ElementName": "Fuel-Tank Type",
+      "Id": 3,
+      "Name": "Submerged in frame"
+    },
+    {
+      "ElementName": "Fuel-Tank Type",
+      "Id": 4,
+      "Name": "Perimeter mount"
+    }
+  ]
+}

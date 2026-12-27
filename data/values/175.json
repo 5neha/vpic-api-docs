@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:175",
+  "Results": [
+    {
+      "ElementName": "Event Data Recorder (EDR)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Event Data Recorder (EDR)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Event Data Recorder (EDR)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

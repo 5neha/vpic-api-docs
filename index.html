@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>vPIC API — Documentation, OpenAPI &amp; Live Tests</title>
+      <meta
+         name="description"
+         content="Verified, testable documentation for the free NHTSA vPIC Vehicle API: OpenAPI, data dictionary, error codes, rate limits, live endpoint explorer, batch decoding, and smoke tests."
+      />
+      <link
+         rel="icon"
+         href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>"
+      />
+      <script>
+         (function () {
+            try {
+               var t = localStorage.getItem("vpic-theme");
+               if (t !== "light" && t !== "dark") {
+                  t =
+                     window.matchMedia &&
+                     window.matchMedia("(prefers-color-scheme: dark)").matches
+                        ? "dark"
+                        : "light";
+               }
+               document.documentElement.setAttribute("data-theme", t);
+            } catch (e) {
+               document.documentElement.setAttribute("data-theme", "light");
+            }
+         })();
+      </script>
+      <link rel="stylesheet" href="assets/style.css" />
+      <script defer src="assets/theme.js"></script>
+      <script>
+         window.VPIC_BASE = "";
+      </script>
+      <script defer src="assets/app.js"></script>
+   </head>
+   <body>
+      <header class="topbar">
+         <a class="brand" href="index.html">vPIC API Docs</a>
+         <span class="tag">Unofficial · Verified 2026-12-18</span>
+         <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Toggle color theme"
+         ></button>
+      </header>
+      <div class="hero">
+         <h1>The NHTSA Vehicle API Documentation</h1>
+         <p class="lede">
+            Free VIN decoding and vehicle specs. No API key. 26 live endpoint
+            forms, a 145-variable data dictionary, an OpenAPI 3.1 spec, measured
+            rate limits, and live tests you can click.
+         </p>
+         <div class="badges">
+            <span class="badge" id="verify-badge">verification loading…</span>
+            <span class="badge"
+               >Upstream: vPIC 4.10 · code change 2026-10-17</span
+            >
+            <span class="badge">Audited 2026-12-18</span>
+         </div>
+      </div>
+      <div class="cards" data-cards="sections"></div>
+      <div class="resources">
+         <a href="openapi/vpic.yaml">OpenAPI YAML</a>
+         <a href="playground/index.html">Playground</a>
+         <a href="docs/reference.html">Full reference</a>
+         <a href="docs/data-dictionary-full.html">Full dictionary</a>
+         <a href="reports/endpoint-verification.html">Verification report</a>
+         <a href="docs/changelog.html">Changelog</a>
+      </div>
+      <main class="content wide">
+         <div class="prose" data-md="index"></div>
+      </main>
+      <footer class="foot">
+         Community project. Not affiliated with or endorsed by NHTSA. Docs &amp;
+         code: MIT · Data: US Government public domain ·
+         <a href="https://5neha.github.io/vpic-api-guide/">Guide</a> ·
+         <a href="https://github.com/5neha/vpic-api-docs">Source</a>
+      </footer>
+   </body>
+</html>

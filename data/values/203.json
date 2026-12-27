@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:203",
+  "Results": [
+    {
+      "ElementName": "Wheelie Mitigation",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Wheelie Mitigation",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Wheelie Mitigation",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

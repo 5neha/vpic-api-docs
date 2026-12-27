@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:195",
+  "Results": [
+    {
+      "ElementName": "Non-Land Use",
+      "Id": 1,
+      "Name": "Air"
+    },
+    {
+      "ElementName": "Non-Land Use",
+      "Id": 2,
+      "Name": "Water"
+    },
+    {
+      "ElementName": "Non-Land Use",
+      "Id": 3,
+      "Name": "Air and Water"
+    }
+  ]
+}

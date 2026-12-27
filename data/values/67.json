@@ -1,0 +1,52 @@
+{
+  "Count": 9,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:67",
+  "Results": [
+    {
+      "ElementName": "Fuel Delivery/Fuel Injection Type",
+      "Id": 1,
+      "Name": "Stoichiometric Gasoline Direct Injection (SGDI)"
+    },
+    {
+      "ElementName": "Fuel Delivery/Fuel Injection Type",
+      "Id": 2,
+      "Name": "Lean-Burn Gasoline Direct Injection (LBGDI)"
+    },
+    {
+      "ElementName": "Fuel Delivery/Fuel Injection Type",
+      "Id": 3,
+      "Name": "Multipoint Fuel Injection (MPFI)"
+    },
+    {
+      "ElementName": "Fuel Delivery/Fuel Injection Type",
+      "Id": 4,
+      "Name": "Sequential Fuel Injection (SFI)"
+    },
+    {
+      "ElementName": "Fuel Delivery/Fuel Injection Type",
+      "Id": 5,
+      "Name": "Throttle Body Fuel Injection (TBI)"
+    },
+    {
+      "ElementName": "Fuel Delivery/Fuel Injection Type",
+      "Id": 6,
+      "Name": "Common Rail Direct Injection Diesel (CRDI)"
+    },
+    {
+      "ElementName": "Fuel Delivery/Fuel Injection Type",
+      "Id": 7,
+      "Name": "Unit Injector Direct Injection Diesel (UDI)"
+    },
+    {
+      "ElementName": "Fuel Delivery/Fuel Injection Type",
+      "Id": 9,
+      "Name": "Compression Ignition"
+    },
+    {
+      "ElementName": "Fuel Delivery/Fuel Injection Type",
+      "Id": 10,
+      "Name": "Transistor Controlled Ignition (TCI)"
+    }
+  ]
+}

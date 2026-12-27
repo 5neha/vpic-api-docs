@@ -1,0 +1,17 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:122",
+  "Results": [
+    {
+      "ElementName": "Cooling Type",
+      "Id": 1,
+      "Name": "Air"
+    },
+    {
+      "ElementName": "Cooling Type",
+      "Id": 2,
+      "Name": "Water"
+    }
+  ]
+}

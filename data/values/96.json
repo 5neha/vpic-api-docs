@@ -1,0 +1,362 @@
+{
+  "Count": 71,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:96",
+  "Results": [
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 1,
+      "Name": "Convertible(excludes sun-roof,t-bar)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 2,
+      "Name": "2-door sedan,hardtop,coupe"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 3,
+      "Name": "3-door/2-door hatchback"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 4,
+      "Name": "4-door sedan, hardtop"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 5,
+      "Name": "5-door/4-door hatchback"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 6,
+      "Name": "Station Wagon (excluding van and truck based)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 7,
+      "Name": "Hatchback, number of doors unknown"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 8,
+      "Name": "Sedan/Hardtop, number of doors unknown"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 9,
+      "Name": "Other or Unknown automobile type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 10,
+      "Name": "Auto-based pickup (includes E1 Camino, Caballero, Ranchero, SSR, G8-ST, Subaru Brat, Rabbit Pickup)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 11,
+      "Name": "Auto-based panel (cargo station wagon, auto-based ambulance or hearse)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 12,
+      "Name": "Large Limousine-more than four side doors or stretched chassis"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 13,
+      "Name": "Three-wheel automobile or automobile derivative"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 14,
+      "Name": "Compact Utility (Utility Vehicle Categories \"Small\" and \"Midsize\")"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 15,
+      "Name": "Large utility (ANSI D16.1 Utility Vehicle Categories and \"Full Size\" and \"Large\")"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 16,
+      "Name": "Utility station wagon (includes suburban limousines, Suburban, Travellall, Grand Wagoneer)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 17,
+      "Name": "3-door coupe"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 19,
+      "Name": "Utility Vehicle, Unknown body type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 20,
+      "Name": "Minivan (Chrysler Town and Country, Caravan, Grand Caravan, Voyager, Voyager, Honda-Odyssey, ...)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 21,
+      "Name": "Large Van-Includes van-based buses (B150-B350, Sportsman, Royal Maxiwagon, Ram, Tradesman,...)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 22,
+      "Name": "Step-van or walk-in van (GVWR less than or equal to 10,000 lbs.)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 28,
+      "Name": "Other van type (Hi-Cube Van, Kary)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 29,
+      "Name": "Unknown van type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 33,
+      "Name": "Convertible pickup"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 34,
+      "Name": "Light Pickup"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 39,
+      "Name": "Unknown (pickup style) light conventional truck type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 40,
+      "Name": "Cab Chassis Based (includes Rescue Vehicle, Light Stake, Dump, and Tow Truck)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 41,
+      "Name": "Truck based panel"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 42,
+      "Name": "Light Vehicle Based Motor Home [chassis mounted]"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 45,
+      "Name": "Other light conventional truck type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 48,
+      "Name": "Unknown light truck type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 49,
+      "Name": "Unknown light vehicle type (automobile,utility vehicle, van, or light truck)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 50,
+      "Name": "School Bus"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 51,
+      "Name": "Cross Country/Intercity Bus"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 52,
+      "Name": "Transit Bus (City Bus)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 55,
+      "Name": "Van-Based Bus GVWR greater than 10,000 lbs."
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 58,
+      "Name": "Other Bus Type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 59,
+      "Name": "Unknown Bus Type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 60,
+      "Name": "Step van (GVWR greater than 10,000 lbs.)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 61,
+      "Name": "Single-unit straight truck or Cab-Chassis (GVWR range 10,001 to 19,500 lbs.)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 62,
+      "Name": "Single-unit straight truck or Cab-Chassis (GVWR range 19,501 to 26,000 lbs.)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 63,
+      "Name": "Single-unit straight truck or Cab-Chassis (GVWR greater than 26,000 lbs.)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 64,
+      "Name": "Single-unit straight truck or Cab-Chassis (GVWR unknown)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 65,
+      "Name": "Medium/Heavy Vehicle Based Motor Home"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 66,
+      "Name": "Truck-tractor (Cab only, or with any number of trailing unit; any weight)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 67,
+      "Name": "Medium/heavy Pickup (GVWR greater than 10,000 lbs.)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 71,
+      "Name": "Unknown if single unit or combination unit Medium Truck (GVWR range 10,001 lbs. to 26,000 lbs.)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 72,
+      "Name": "Unknown if single unit or combination unit Heavy Truck (GVWR greater than 26,000 lbs.)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 73,
+      "Name": "Camper or Motor Home, unknown GVWR"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 78,
+      "Name": "Unknown medium/heavy truck type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 79,
+      "Name": "Unknown truck type (light/medium/heavy)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 80,
+      "Name": "Two Wheel Motorcycle (excluding motor scooters)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 81,
+      "Name": "Moped"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 82,
+      "Name": "Three-wheel Motorcycle (2 Rear Wheels)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 83,
+      "Name": "Off-road Motorcycle"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 84,
+      "Name": "Motor Scooter"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 85,
+      "Name": "Unenclosed Three Wheel Motorcycle / Unenclosed Autocycle (1 Rear Wheel)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 86,
+      "Name": "Enclosed Three Wheel Motorcycle / Enclosed Autocycle (1 Rear Wheel)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 87,
+      "Name": "Unknown Three Wheel Motorcycle Type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 88,
+      "Name": "Other motored cycle type (mini-bikes, pocket motorcycles \"pocket bikes\")"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 89,
+      "Name": "Unknown motored cycle type"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 90,
+      "Name": "ATV/ATC [All-Terrain Cycle]"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 91,
+      "Name": "Snowmobile"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 92,
+      "Name": "Farm equipment other than trucks"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 93,
+      "Name": "Construction equipment other than trucks (includes graders)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 94,
+      "Name": "Low Speed Vehicle (LSV) / Neighborhood Electric Vehicle (NEV)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 95,
+      "Name": "Golf Cart"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 96,
+      "Name": "Multipurpose Off-Highway Utility Vehicles [MOHUV] or Recreational Off-Highway Vehicle [ROV]"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 97,
+      "Name": "Other vehicle type (includes go-cart, fork-lift, city street sweeper dunes/swamp buggy)"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 98,
+      "Name": "Not Reported"
+    },
+    {
+      "ElementName": "NCSA Body Type",
+      "Id": 99,
+      "Name": "Unknown body type"
+    }
+  ]
+}

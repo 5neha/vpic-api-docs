@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:102",
+  "Results": [
+    {
+      "ElementName": "Lane Departure Warning (LDW)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Lane Departure Warning (LDW)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Lane Departure Warning (LDW)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

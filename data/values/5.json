@@ -1,0 +1,362 @@
+{
+  "Count": 71,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:5",
+  "Results": [
+    {
+      "ElementName": "Body Class",
+      "Id": 1,
+      "Name": "Convertible/Cabriolet"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 2,
+      "Name": "Minivan"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 3,
+      "Name": "Coupe"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 4,
+      "Name": "Low Speed Vehicle [LSV]/Neighborhood Electric Vehicle [NEV]"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 5,
+      "Name": "Hatchback/Liftback/Notchback"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 6,
+      "Name": "Motorcycle - Standard"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 7,
+      "Name": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 8,
+      "Name": "Crossover Utility Vehicle [CUV]"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 9,
+      "Name": "Van"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 10,
+      "Name": "Roadster"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 11,
+      "Name": "Truck"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 12,
+      "Name": "Motorcycle - Scooter"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 13,
+      "Name": "Sedan/Saloon"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 15,
+      "Name": "Wagon"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 16,
+      "Name": "Bus"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 60,
+      "Name": "Pickup"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 61,
+      "Name": "Trailer"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 62,
+      "Name": "Incomplete - Cutaway"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 63,
+      "Name": "Incomplete - Chassis Cab (Single Cab)"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 64,
+      "Name": "Incomplete - Glider"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 65,
+      "Name": "Incomplete"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 66,
+      "Name": "Truck-Tractor"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 67,
+      "Name": "Incomplete - Stripped Chassis"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 68,
+      "Name": "Streetcar/Trolley"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 69,
+      "Name": "Off-Road Vehicle - All-Terrain Vehicle [ATV] (Motorcycle-Style)"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 70,
+      "Name": "Incomplete - Chassis Cab (Double Cab)"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 71,
+      "Name": "Incomplete - School Bus Chassis"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 72,
+      "Name": "Incomplete - Commercial Bus Chassis"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 73,
+      "Name": "Bus - School Bus"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 74,
+      "Name": "Incomplete - Chassis Cab (Number of Cab Unknown)"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 75,
+      "Name": "Incomplete - Transit Bus Chassis"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 76,
+      "Name": "Incomplete - Motor Coach Chassis"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 77,
+      "Name": "Incomplete - Shuttle Bus Chassis"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 78,
+      "Name": "Incomplete - Motor Home Chassis"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 80,
+      "Name": "Motorcycle - Sport"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 81,
+      "Name": "Motorcycle - Touring/Sport Touring"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 82,
+      "Name": "Motorcycle - Cruiser"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 83,
+      "Name": "Motorcycle - Three-Wheeled Motorcycle [2 Rear Wheels]"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 84,
+      "Name": "Off-Road Vehicle - Dirt Bike/Off-Road"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 85,
+      "Name": "Motorcycle - Dual-Sport/Adventure/Supermoto/On-Off Road"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 86,
+      "Name": "Off-Road Vehicle - Enduro (Off-road long distance racing)"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 87,
+      "Name": "Motorcycle - Small/Minibike"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 88,
+      "Name": "Off-Road Vehicle - Go-Kart"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 90,
+      "Name": "Motorcycle - Side Car"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 94,
+      "Name": "Motorcycle - Custom"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 95,
+      "Name": "Cargo Van"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 97,
+      "Name": "Off-Road Vehicle - Snowmobile"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 98,
+      "Name": "Motorcycle - Street"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 100,
+      "Name": "Motorcycle - Enclosed Three Wheeled or Enclosed Autocycle [1 Rear Wheel]"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 103,
+      "Name": "Motorcycle - Unenclosed Three Wheeled or Open Autocycle [1 Rear Wheel]"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 104,
+      "Name": "Motorcycle - Moped"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 105,
+      "Name": "Off-Road Vehicle - Multipurpose Off-Highway Utility Vehicle [MOHUV] or Recreational Off-Highway Vehicle [ROV]"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 107,
+      "Name": "Incomplete - Bus Chassis"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 108,
+      "Name": "Motorhome"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 109,
+      "Name": "Motorcycle - Cross Country"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 110,
+      "Name": "Motorcycle - Underbone"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 111,
+      "Name": "Step Van/Walk-in Van"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 112,
+      "Name": "Incomplete - Commercial Chassis"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 113,
+      "Name": "Off-Road Vehicle - Motocross (Off-road short distance, closed track racing)"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 114,
+      "Name": "Motorcycle - Competition"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 116,
+      "Name": "Incomplete - Trailer Chassis"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 117,
+      "Name": "Limousine"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 119,
+      "Name": "Sport Utility Truck [SUT]"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 124,
+      "Name": "Off-Road Vehicle - Golf Cart"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 125,
+      "Name": "Motorcycle - Unknown Body Class"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 126,
+      "Name": "Off-Road Vehicle - Farm Equipment"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 127,
+      "Name": "Off-Road Vehicle - Construction Equipment"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 128,
+      "Name": "Ambulance"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 129,
+      "Name": "Street Sweeper"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 130,
+      "Name": "Fire Apparatus"
+    },
+    {
+      "ElementName": "Body Class",
+      "Id": 131,
+      "Name": "Motorcycle - Three Wheeled, Unknown Enclosure or Autocycle, Unknown Enclosure"
+    }
+  ]
+}

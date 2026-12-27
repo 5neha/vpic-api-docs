@@ -1,0 +1,17 @@
+{
+  "Count": 2,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:168",
+  "Results": [
+    {
+      "ElementName": "Tire Pressure Monitoring System (TPMS) Type",
+      "Id": 1,
+      "Name": "Direct"
+    },
+    {
+      "ElementName": "Tire Pressure Monitoring System (TPMS) Type",
+      "Id": 2,
+      "Name": "Indirect"
+    }
+  ]
+}

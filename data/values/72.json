@@ -1,0 +1,27 @@
+{
+  "Count": 4,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:72",
+  "Results": [
+    {
+      "ElementName": "EV Drive Unit",
+      "Id": 1,
+      "Name": "Dual Motor"
+    },
+    {
+      "ElementName": "EV Drive Unit",
+      "Id": 2,
+      "Name": "Single Motor"
+    },
+    {
+      "ElementName": "EV Drive Unit",
+      "Id": 3,
+      "Name": "Triple Motor"
+    },
+    {
+      "ElementName": "EV Drive Unit",
+      "Id": 4,
+      "Name": "Quad Motor"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "Count": 4,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:152",
+  "Results": [
+    {
+      "ElementName": "Motorcycle Suspension Type",
+      "Id": 1,
+      "Name": "Hardtail/Rigid Frame"
+    },
+    {
+      "ElementName": "Motorcycle Suspension Type",
+      "Id": 2,
+      "Name": "Softail"
+    },
+    {
+      "ElementName": "Motorcycle Suspension Type",
+      "Id": 3,
+      "Name": "Swingarm/Wing Fork/Pivoted Fork"
+    },
+    {
+      "ElementName": "Motorcycle Suspension Type",
+      "Id": 4,
+      "Name": "Rubber Mount"
+    }
+  ]
+}

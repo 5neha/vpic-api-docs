@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:99",
+  "Results": [
+    {
+      "ElementName": "Electronic Stability Control (ESC)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Electronic Stability Control (ESC)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Electronic Stability Control (ESC)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}

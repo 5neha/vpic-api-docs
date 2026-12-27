@@ -1,0 +1,955 @@
+openapi: 3.1.0
+info:
+  title: NHTSA vPIC Vehicle API
+  version: 1.0.0
+  description: >
+    Unofficial OpenAPI description of the NHTSA vPIC Vehicle API, verified
+    against upstream vPIC 4.10 (code change 2026-10-17) on 2026-12-18.
+    No authentication. Always send format=json; the server default is XML.
+    ErrorCode is a comma-joined string and HTTP 200 does not imply a clean
+    decode. Batch decoding accepts at most 50 VINs; overflow returns HTTP 200
+    with Count 0 and Message "Execution Error". GetEquipmentPlantCodes is
+    listed by NHTSA but returned 404 in every documented form at audit time.
+  contact:
+    name: NHTSA vPIC
+    url: https://vpic.nhtsa.dot.gov/api/
+  license:
+    name: US Government public domain (data)
+    url: https://www.usa.gov/government-works
+servers:
+  - url: https://vpic.nhtsa.dot.gov/api
+security: []
+tags:
+  - name: VIN Decoding
+  - name: Makes and Models
+  - name: Manufacturers
+  - name: Variables
+  - name: Other
+paths:
+  /vehicles/DecodeVin/{vin}:
+    get:
+      tags: [VIN Decoding]
+      operationId: decodeVin
+      summary: Decode a VIN (variable/value pair list)
+      parameters:
+        - $ref: "#/components/parameters/Vin"
+        - $ref: "#/components/parameters/ModelYear"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Decoded variables as pairs
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PairListResponse"
+  /vehicles/DecodeVinValues/{vin}:
+    get:
+      tags: [VIN Decoding]
+      operationId: decodeVinValues
+      summary: Decode a VIN (flat field object)
+      parameters:
+        - $ref: "#/components/parameters/Vin"
+        - $ref: "#/components/parameters/ModelYear"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: One flat object with 154 string-or-null fields
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/FlatResponse"
+            text/csv:
+              schema:
+                type: string
+            application/xml:
+              schema:
+                type: string
+  /vehicles/DecodeVinExtended/{vin}:
+    get:
+      tags: [VIN Decoding]
+      operationId: decodeVinExtended
+      summary: Decode a VIN with extended variables (pair list)
+      parameters:
+        - $ref: "#/components/parameters/Vin"
+        - $ref: "#/components/parameters/ModelYear"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Extended pair list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PairListResponse"
+  /vehicles/DecodeVinValuesExtended/{vin}:
+    get:
+      tags: [VIN Decoding]
+      operationId: decodeVinValuesExtended
+      summary: Decode a VIN with extended variables (flat object)
+      parameters:
+        - $ref: "#/components/parameters/Vin"
+        - $ref: "#/components/parameters/ModelYear"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Extended flat object
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/FlatResponse"
+  /vehicles/DecodeVINValuesBatch/:
+    post:
+      tags: [VIN Decoding]
+      operationId: decodeVinValuesBatch
+      summary: Batch decode up to 50 VINs
+      description: >
+        Form-encoded body. data holds VINs separated by semicolons; an optional
+        model year may follow a VIN after a comma (VIN,YYYY). More than 50 VINs
+        returns HTTP 200, Count 0, Message "Execution Error".
+      requestBody:
+        required: true
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required: [data]
+              properties:
+                data:
+                  type: string
+                  examples:
+                    - "5UXWX7C5*BA,2011;1HGCM82633A004352"
+                format:
+                  type: string
+                  enum: [json, csv, xml]
+      responses:
+        "200":
+          description: One flat object per submitted VIN (or the overflow signature)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/FlatBatchResponse"
+  /vehicles/DecodeWMI/{wmi}:
+    get:
+      tags: [VIN Decoding]
+      operationId: decodeWmi
+      summary: Decode a 3-character World Manufacturer Identifier
+      parameters:
+        - name: wmi
+          in: path
+          required: true
+          schema:
+            type: string
+            minLength: 3
+            maxLength: 3
+          example: 1FD
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: WMI record
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WmiDecodeResponse"
+  /vehicles/GetWMIsForManufacturer/{manufacturer}:
+    get:
+      tags: [Manufacturers]
+      operationId: getWmisForManufacturer
+      summary: WMIs for a manufacturer name or ID
+      parameters:
+        - $ref: "#/components/parameters/Manufacturer"
+        - name: vehicleType
+          in: query
+          required: false
+          schema:
+            type: string
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: WMI list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WmiListResponse"
+  /vehicles/GetAllMakes:
+    get:
+      tags: [Makes and Models]
+      operationId: getAllMakes
+      summary: All makes (12,488 at audit time)
+      parameters:
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Make list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MakesResponse"
+  /vehicles/GetAllManufacturers:
+    get:
+      tags: [Manufacturers]
+      operationId: getAllManufacturers
+      summary: All manufacturers, 100 per page
+      parameters:
+        - name: page
+          in: query
+          required: false
+          schema:
+            type: integer
+            minimum: 1
+        - name: manufacturerType
+          in: query
+          required: false
+          schema:
+            type: string
+          example: Intermediate
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Manufacturer page
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ManufacturersResponse"
+  /vehicles/GetManufacturerDetails/{manufacturer}:
+    get:
+      tags: [Manufacturers]
+      operationId: getManufacturerDetails
+      summary: Manufacturer details by name or numeric ID
+      description: The official example ID 989 returned Count 0 at audit time; 988 works.
+      parameters:
+        - $ref: "#/components/parameters/Manufacturer"
+        - name: vehicleType
+          in: query
+          required: false
+          schema:
+            type: string
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Manufacturer detail records
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ManufacturerDetailsResponse"
+  /vehicles/GetMakeForManufacturer/{manufacturer}:
+    get:
+      tags: [Manufacturers]
+      operationId: getMakeForManufacturer
+      summary: Makes registered by a manufacturer
+      parameters:
+        - $ref: "#/components/parameters/Manufacturer"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Make list with manufacturer name
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MakesResponse"
+  /vehicles/GetMakesForManufacturerAndYear/{manufacturer}:
+    get:
+      tags: [Manufacturers]
+      operationId: getMakesForManufacturerAndYear
+      summary: Makes for a manufacturer and model year
+      parameters:
+        - $ref: "#/components/parameters/Manufacturer"
+        - name: year
+          in: query
+          required: false
+          schema:
+            type: integer
+          example: 2013
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Make list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MakesResponse"
+  /vehicles/GetMakesForVehicleType/{vehicleType}:
+    get:
+      tags: [Makes and Models]
+      operationId: getMakesForVehicleType
+      summary: Makes that produce a vehicle type
+      parameters:
+        - name: vehicleType
+          in: path
+          required: true
+          schema:
+            type: string
+          example: car
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Make list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MakesResponse"
+  /vehicles/GetVehicleTypesForMake/{make}:
+    get:
+      tags: [Makes and Models]
+      operationId: getVehicleTypesForMake
+      summary: Vehicle types for a make name
+      parameters:
+        - $ref: "#/components/parameters/Make"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Vehicle type list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/VehicleTypesResponse"
+  /vehicles/GetVehicleTypesForMakeId/{makeId}:
+    get:
+      tags: [Makes and Models]
+      operationId: getVehicleTypesForMakeId
+      summary: Vehicle types for a make ID
+      parameters:
+        - $ref: "#/components/parameters/MakeId"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Vehicle type list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/VehicleTypesResponse"
+  /vehicles/GetModelsForMake/{make}:
+    get:
+      tags: [Makes and Models]
+      operationId: getModelsForMake
+      summary: Models for a make name (fuzzy; prefer ID for precision)
+      parameters:
+        - $ref: "#/components/parameters/Make"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Model list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ModelsResponse"
+  /vehicles/GetModelsForMakeId/{makeId}:
+    get:
+      tags: [Makes and Models]
+      operationId: getModelsForMakeId
+      summary: Models for a make ID
+      parameters:
+        - $ref: "#/components/parameters/MakeId"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Model list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ModelsResponse"
+  /vehicles/GetModelsForMakeYear/make/{make}/modelyear/{modelyear}:
+    get:
+      tags: [Makes and Models]
+      operationId: getModelsForMakeAndYear
+      summary: Models for make and model year
+      parameters:
+        - $ref: "#/components/parameters/Make"
+        - $ref: "#/components/parameters/ModelYearPath"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Model list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ModelsResponse"
+  /vehicles/GetModelsForMakeYear/make/{make}/vehicletype/{vehicletype}:
+    get:
+      tags: [Makes and Models]
+      operationId: getModelsForMakeAndType
+      summary: Models for make and vehicle type
+      parameters:
+        - $ref: "#/components/parameters/Make"
+        - $ref: "#/components/parameters/VehicleTypePath"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Model list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ModelsResponse"
+  /vehicles/GetModelsForMakeYear/make/{make}/modelyear/{modelyear}/vehicletype/{vehicletype}:
+    get:
+      tags: [Makes and Models]
+      operationId: getModelsForMakeYearType
+      summary: Models for make, model year, and vehicle type
+      parameters:
+        - $ref: "#/components/parameters/Make"
+        - $ref: "#/components/parameters/ModelYearPath"
+        - $ref: "#/components/parameters/VehicleTypePath"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Model list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ModelsResponse"
+  /vehicles/GetModelsForMakeIdYear/makeId/{makeId}/modelyear/{modelyear}:
+    get:
+      tags: [Makes and Models]
+      operationId: getModelsForMakeIdAndYear
+      summary: Models for make ID and model year
+      parameters:
+        - $ref: "#/components/parameters/MakeId"
+        - $ref: "#/components/parameters/ModelYearPath"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Model list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ModelsResponse"
+  /vehicles/GetModelsForMakeIdYear/makeId/{makeId}/modelyear/{modelyear}/vehicletype/{vehicletype}:
+    get:
+      tags: [Makes and Models]
+      operationId: getModelsForMakeIdYearType
+      summary: Models for make ID, model year, and vehicle type
+      parameters:
+        - $ref: "#/components/parameters/MakeId"
+        - $ref: "#/components/parameters/ModelYearPath"
+        - $ref: "#/components/parameters/VehicleTypePath"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Model list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ModelsResponse"
+  /vehicles/GetVehicleVariableList:
+    get:
+      tags: [Variables]
+      operationId: getVehicleVariableList
+      summary: All decoded variables (145 at audit time)
+      description: Descriptions contain HTML; sanitize before rendering.
+      parameters:
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Variable catalog
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/VariablesResponse"
+  /vehicles/GetVehicleVariableValuesList/{variable}:
+    get:
+      tags: [Variables]
+      operationId: getVehicleVariableValuesList
+      summary: Lookup values for a variable by name or ID (143 = error codes)
+      parameters:
+        - name: variable
+          in: path
+          required: true
+          schema:
+            type: string
+          examples:
+            name:
+              value: battery type
+            id:
+              value: "143"
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Value list (Id/Name casing differs from the catalog's ID)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/VariableValuesResponse"
+  /vehicles/GetCanadianVehicleSpecifications/:
+    get:
+      tags: [Other]
+      operationId: getCanadianVehicleSpecifications
+      summary: Canadian vehicle specifications by year, make, optional model
+      parameters:
+        - name: year
+          in: query
+          required: true
+          schema:
+            type: integer
+          example: 2015
+        - name: make
+          in: query
+          required: true
+          schema:
+            type: string
+          example: audi
+        - name: model
+          in: query
+          required: false
+          schema:
+            type: string
+          example: a4
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Specification records (Content-Type text/json on this endpoint)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GenericListResponse"
+  /vehicles/GetParts:
+    get:
+      tags: [Other]
+      operationId: getParts
+      summary: Parts/manufacturer-communication letters by type and date range
+      parameters:
+        - name: type
+          in: query
+          required: true
+          schema:
+            type: integer
+            enum: [565, 566]
+        - name: fromDate
+          in: query
+          required: true
+          schema:
+            type: string
+          example: 1/1/2015
+        - name: toDate
+          in: query
+          required: true
+          schema:
+            type: string
+          example: 5/5/2015
+        - name: page
+          in: query
+          required: false
+          schema:
+            type: integer
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "200":
+          description: Part letter records
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PartsResponse"
+  /vehicles/GetEquipmentPlantCodes/{year}:
+    get:
+      tags: [Other]
+      operationId: getEquipmentPlantCodes
+      summary: Equipment plant codes (listed by NHTSA, broken upstream)
+      deprecated: true
+      description: Returned HTTP 404 in every documented form on 2026-12-18.
+      parameters:
+        - name: year
+          in: path
+          required: true
+          schema:
+            type: integer
+          example: 2015
+        - $ref: "#/components/parameters/Format"
+      responses:
+        "404":
+          description: Route not present at audit time
+components:
+  parameters:
+    Vin:
+      name: vin
+      in: path
+      required: true
+      schema:
+        type: string
+      example: 1HGCM82633A004352
+      description: Full 17-character VIN, or a partial VIN with modelyear supplied.
+    ModelYear:
+      name: modelyear
+      in: query
+      required: false
+      schema:
+        type: integer
+        minimum: 1981
+      example: 2011
+    ModelYearPath:
+      name: modelyear
+      in: path
+      required: true
+      schema:
+        type: integer
+      example: 2015
+    Format:
+      name: format
+      in: query
+      required: false
+      schema:
+        type: string
+        enum: [json, csv, xml]
+      description: Omit and the server returns XML. Always send json.
+    Make:
+      name: make
+      in: path
+      required: true
+      schema:
+        type: string
+      example: honda
+    MakeId:
+      name: makeId
+      in: path
+      required: true
+      schema:
+        type: integer
+      example: 474
+    Manufacturer:
+      name: manufacturer
+      in: path
+      required: true
+      schema:
+        type: string
+      example: "988"
+      description: Manufacturer name (substring match) or numeric ID.
+    VehicleTypePath:
+      name: vehicletype
+      in: path
+      required: true
+      schema:
+        type: string
+      example: truck
+  schemas:
+    Envelope:
+      type: object
+      properties:
+        Count:
+          type: integer
+        Message:
+          type: [string, "null"]
+        SearchCriteria:
+          type: [string, "null"]
+    VariablePair:
+      type: object
+      properties:
+        Variable:
+          type: string
+        VariableId:
+          type: [integer, "null"]
+        Value:
+          type: [string, "null"]
+        ValueId:
+          type: [string, integer, "null"]
+    PairListResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                $ref: "#/components/schemas/VariablePair"
+    DecodeVinValues:
+      type: object
+      description: >
+        154 fields at audit time; every value is a string or null. Empty string
+        means no data on file, not feature-absent. Key fields are named below;
+        the full field list is the data dictionary.
+      properties:
+        VIN:
+          type: [string, "null"]
+        Make:
+          type: [string, "null"]
+        MakeID:
+          type: [string, "null"]
+        Model:
+          type: [string, "null"]
+        ModelID:
+          type: [string, "null"]
+        ModelYear:
+          type: [string, "null"]
+        Manufacturer:
+          type: [string, "null"]
+        ManufacturerId:
+          type: [string, "null"]
+        BodyClass:
+          type: [string, "null"]
+        VehicleType:
+          type: [string, "null"]
+        Doors:
+          type: [string, "null"]
+        PlantCity:
+          type: [string, "null"]
+        PlantCountry:
+          type: [string, "null"]
+        FuelTypePrimary:
+          type: [string, "null"]
+        EngineCylinders:
+          type: [string, "null"]
+        DisplacementL:
+          type: [string, "null"]
+        DriveType:
+          type: [string, "null"]
+        TransmissionStyle:
+          type: [string, "null"]
+        SuggestedVIN:
+          type: [string, "null"]
+        ErrorCode:
+          type: [string, "null"]
+          description: Comma-joined codes, e.g. "0", "6", "1,400". See variable 143.
+          pattern: "^[0-9]+(,[0-9]+)*$"
+        ErrorText:
+          type: [string, "null"]
+        AdditionalErrorText:
+          type: [string, "null"]
+        PossibleValues:
+          type: [string, "null"]
+        VehicleDescriptor:
+          type: [string, "null"]
+      additionalProperties:
+        type: [string, "null"]
+    FlatResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              maxItems: 1
+              items:
+                $ref: "#/components/schemas/DecodeVinValues"
+    FlatBatchResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              maxItems: 50
+              items:
+                $ref: "#/components/schemas/DecodeVinValues"
+    Make:
+      type: object
+      properties:
+        Make_ID:
+          type: integer
+        Make_Name:
+          type: string
+      additionalProperties: true
+    MakesResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                $ref: "#/components/schemas/Make"
+    Model:
+      type: object
+      properties:
+        Make_ID:
+          type: integer
+        Make_Name:
+          type: string
+        Model_ID:
+          type: integer
+        Model_Name:
+          type: string
+      additionalProperties: true
+    ModelsResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                $ref: "#/components/schemas/Model"
+    VehicleType:
+      type: object
+      properties:
+        MakeId:
+          type: [string, integer]
+        MakeName:
+          type: string
+        VehicleTypeId:
+          type: [string, integer]
+        VehicleTypeName:
+          type: string
+      additionalProperties: true
+    VehicleTypesResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                $ref: "#/components/schemas/VehicleType"
+    Manufacturer:
+      type: object
+      properties:
+        Mfr_ID:
+          type: [string, integer]
+        Mfr_Name:
+          type: string
+        Mfr_CommonName:
+          type: [string, "null"]
+        Country:
+          type: [string, "null"]
+        VehicleTypes:
+          type: array
+          items:
+            type: object
+            additionalProperties: true
+      additionalProperties: true
+    ManufacturersResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                $ref: "#/components/schemas/Manufacturer"
+    ManufacturerDetailsResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                type: object
+                properties:
+                  Address:
+                    type: [string, "null"]
+                  City:
+                    type: [string, "null"]
+                  Country:
+                    type: [string, "null"]
+                  ContactEmail:
+                    type: [string, "null"]
+                  ContactPhone:
+                    type: [string, "null"]
+                additionalProperties: true
+    WmiDecodeResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                type: object
+                properties:
+                  WMI:
+                    type: [string, "null"]
+                  CommonName:
+                    type: [string, "null"]
+                  Make:
+                    type: [string, "null"]
+                  ManufacturerName:
+                    type: [string, "null"]
+                  ParentCompanyName:
+                    type: [string, "null"]
+                  DateAvailableToPublic:
+                    type: [string, "null"]
+                additionalProperties: true
+    WmiListResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                type: object
+                properties:
+                  Id:
+                    type: [string, integer]
+                  Name:
+                    type: string
+                  Country:
+                    type: [string, "null"]
+                  VehicleType:
+                    type: [string, "null"]
+                additionalProperties: true
+    Variable:
+      type: object
+      properties:
+        ID:
+          type: integer
+        Name:
+          type: string
+        GroupName:
+          type: [string, "null"]
+        DataType:
+          type: string
+          enum: [string, int, decimal, lookup]
+        Description:
+          type: [string, "null"]
+          description: Contains HTML.
+    VariablesResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                $ref: "#/components/schemas/Variable"
+    VariableValuesResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                type: object
+                properties:
+                  Id:
+                    type: [string, integer]
+                  Name:
+                    type: string
+                additionalProperties: true
+    Part:
+      type: object
+      properties:
+        Name:
+          type: string
+        Type:
+          type: [string, integer]
+        LetterDate:
+          type: [string, "null"]
+        ManufacturerId:
+          type: [string, integer]
+        ManufacturerName:
+          type: [string, "null"]
+        ModelYearFrom:
+          type: [string, "null"]
+        ModelYearTo:
+          type: [string, "null"]
+        CoverLetterURL:
+          type: [string, "null"]
+        URL:
+          type: [string, "null"]
+      additionalProperties: true
+    PartsResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                $ref: "#/components/schemas/Part"
+    GenericListResponse:
+      allOf:
+        - $ref: "#/components/schemas/Envelope"
+        - type: object
+          properties:
+            Results:
+              type: array
+              items:
+                type: object
+                additionalProperties: true

@@ -1,0 +1,22 @@
+{
+  "Count": 3,
+  "Message": "Results returned successfully",
+  "SearchCriteria": "Variable:88",
+  "Results": [
+    {
+      "ElementName": "Blind Spot Warning (BSW)",
+      "Id": 1,
+      "Name": "Standard"
+    },
+    {
+      "ElementName": "Blind Spot Warning (BSW)",
+      "Id": 2,
+      "Name": "Not Available"
+    },
+    {
+      "ElementName": "Blind Spot Warning (BSW)",
+      "Id": 3,
+      "Name": "Optional"
+    }
+  ]
+}
